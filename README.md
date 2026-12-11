@@ -12,6 +12,12 @@ A privacy-first **retrieval-augmented generation (RAG)** system for art historia
 - **Research interface:** chat with source view, concordance, timeline, correspondence network, place map, text comparison, glossary, notes, Zotero export.
 - **Evaluation-driven:** dev/test/external splits, Recall@k and MRR, citation correctness, per-field extraction accuracy. One change per measurement, no tuning on the test set.
 
+| Document table with search across spellings | Place map (server-rendered SVG) | Correspondence network |
+|---|---|---|
+| ![Document table](bilder/arkiv-stuecke.png) | ![Place map](bilder/arkiv-orte.png) | ![Correspondence network](bilder/arkiv-korrespondenz.png) |
+
+<sub>Screenshots of the local research interface. Source text, names and questions are blurred because the sources are unpublished.</sub>
+
 **Stack:** n8n · PostgreSQL + pgvector · Ollama (bge-m3, qwen3:8b) · Python · JavaScript · SQL · Docker Compose · NocoDB · Caddy
 
 The repository is private because it contains material from unpublished archival sources. **Code walkthrough or access on request.**
